@@ -18,21 +18,28 @@ namespace GI2_orai
             bool isSzabalyzatElfogadva = checkBox1.Checked;
 
             string hibaUzenet = "Minden rendben !";
+            var boxIkon = MessageBoxIcon.Information;
+
+           
+
             if (!isNevKitoltve && !isSzabalyzatElfogadva)
             {
                 hibaUzenet = "A név mező kitöltése és a szabályzat elfogadása kötelező!";
+                boxIkon = MessageBoxIcon.Error;
             }
             else if (!isNevKitoltve)
             {
                 hibaUzenet = "A név mező kitöltése kötelező!";
+                boxIkon = MessageBoxIcon.Error;
             }
             else if (!isSzabalyzatElfogadva)
             {
                 hibaUzenet = "A szabályzat elfogadása kötelező!";
+                boxIkon = MessageBoxIcon.Error;
             }
 
             string boxTitle = "Ellenőrzés eredménye";
-            MessageBox.Show(hibaUzenet, boxTitle, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(hibaUzenet, boxTitle, MessageBoxButtons.OK, boxIkon);
 
         }
     }
