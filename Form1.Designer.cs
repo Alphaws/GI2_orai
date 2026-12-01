@@ -28,46 +28,48 @@
         /// </summary>
         private void InitializeComponent()
         {
-            textBox1 = new TextBox();
-            button1 = new Button();
-            button2 = new Button();
+            txtNev = new TextBox();
+            btnNevBeirasa = new Button();
+            btnEllenoriz = new Button();
             checkBox1 = new CheckBox();
             label1 = new Label();
             SuspendLayout();
             // 
-            // textBox1
+            // txtNev
             // 
-            textBox1.Location = new Point(118, 58);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(298, 23);
-            textBox1.TabIndex = 0;
+            txtNev.Location = new Point(118, 58);
+            txtNev.Name = "txtNev";
+            txtNev.Size = new Size(298, 23);
+            txtNev.TabIndex = 0;
             // 
-            // button1
+            // btnNevBeirasa
             // 
-            button1.Location = new Point(122, 146);
-            button1.Name = "button1";
-            button1.Size = new Size(113, 23);
-            button1.TabIndex = 1;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            btnNevBeirasa.Location = new Point(122, 146);
+            btnNevBeirasa.Name = "btnNevBeirasa";
+            btnNevBeirasa.Size = new Size(113, 23);
+            btnNevBeirasa.TabIndex = 1;
+            btnNevBeirasa.Text = "Név beírása";
+            btnNevBeirasa.UseVisualStyleBackColor = true;
+            btnNevBeirasa.Click += button1_Click;
             // 
-            // button2
+            // btnEllenoriz
             // 
-            button2.Location = new Point(303, 146);
-            button2.Name = "button2";
-            button2.Size = new Size(113, 23);
-            button2.TabIndex = 2;
-            button2.Text = "button2";
-            button2.UseVisualStyleBackColor = true;
+            btnEllenoriz.Location = new Point(303, 146);
+            btnEllenoriz.Name = "btnEllenoriz";
+            btnEllenoriz.Size = new Size(113, 23);
+            btnEllenoriz.TabIndex = 2;
+            btnEllenoriz.Text = "Ellenőrzés";
+            btnEllenoriz.UseVisualStyleBackColor = true;
+            btnEllenoriz.Click += btnEllenoriz_Click;
             // 
             // checkBox1
             // 
             checkBox1.AutoSize = true;
             checkBox1.Location = new Point(123, 105);
             checkBox1.Name = "checkBox1";
-            checkBox1.Size = new Size(83, 19);
+            checkBox1.Size = new Size(160, 19);
             checkBox1.TabIndex = 3;
-            checkBox1.Text = "checkBox1";
+            checkBox1.Text = "Elfogadom a szabályzatot";
             checkBox1.UseVisualStyleBackColor = true;
             // 
             // label1
@@ -75,9 +77,9 @@
             label1.AutoSize = true;
             label1.Location = new Point(117, 32);
             label1.Name = "label1";
-            label1.Size = new Size(38, 15);
+            label1.Size = new Size(28, 15);
             label1.TabIndex = 4;
-            label1.Text = "label1";
+            label1.Text = "Név";
             // 
             // Form1
             // 
@@ -86,9 +88,9 @@
             ClientSize = new Size(800, 450);
             Controls.Add(label1);
             Controls.Add(checkBox1);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Controls.Add(textBox1);
+            Controls.Add(btnEllenoriz);
+            Controls.Add(btnNevBeirasa);
+            Controls.Add(txtNev);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -97,9 +99,9 @@
 
         #endregion
 
-        private TextBox textBox1;
-        private Button button1;
-        private Button button2;
+        private TextBox txtNev;
+        private Button btnNevBeirasa;
+        private Button btnEllenoriz;
         private CheckBox checkBox1;
         private Label label1;
     }
